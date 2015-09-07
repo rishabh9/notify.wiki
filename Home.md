@@ -6,6 +6,13 @@ Currently, it is being developed to make use of the following providers:
 
  - SMTP (SSL/TLS)
  - SMS Gateway (Rest API)
- - Pub-Sub System (Faye)
+ - Pub-Sub System (Faye) 
 
 > NOTE: All instructions in this wiki are based on the assumption that you are using a Linux system like Ubuntu.
+
+Instructions for setting up Notify:
+
+1. [Setup the build tools](https://github.com/rishabh9/notify/wiki/Setting-Up-The-Build-Tools) 
+2. [Setup Protocol Buffer](https://github.com/rishabh9/notify/wiki/Setting-Up-Protocol-Buffer) 
+3. [Setup RabbitMQ](https://github.com/rishabh9/notify/wiki/Setting-Up-RabbitMQ) 
+
