@@ -7,3 +7,5 @@ Currently, it is being developed to make use of the following providers:
  - SMTP (SSL/TLS)
  - SMS Gateway (Rest API)
  - Pub-Sub System (Faye)
+
+> NOTE: All instructions in this wiki are based on the assumption that you are using a Linux system like Ubuntu.
